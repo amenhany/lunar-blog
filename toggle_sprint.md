@@ -1,22 +1,22 @@
 # Mastering Lunar Client's Toggle Sprint/Sneak Mod
 
-Movement in Minecraft has undoubtably gotten a lot more competitive over the years, and not just in parkour, but in every field. Holding down multiple buttons while attempting a trickshot is very oldschool, and that is where the Toggle Sprint/Sneak mod comes in! This guide will cover the most common use cases of the mod as well as its extra additions to the vanilla feature on modern versions.
+Movement in Minecraft has undoubtedly gotten a lot more competitive over the years across all game modes and communities, not just parkour. Holding down multiple buttons while attempting a trickshot is very old-school, and that is where the Toggle Sprint/Sneak mod comes in! This guide will cover the most common use cases of the mod as well as its additions to the vanilla feature on modern versions.
 
 <img src="./images/banner.png" style="border-radius: 1rem;" />
 
 ## Why Toggle Sprint?
-If your hands got used to years of holding down Ctrl, this would be a valid question. Here are a few use cases that may or may not apply to you:
-- W-Tapping in 1.8 PvP is made way easier having only to spam W and sprint is guaranteed.
-- Mac or other Keyboard layouts that do not have Ctrl at the corner can make it hard to hold sprint.
-- Sprint is guaranteed in Speedrunning to optimize movement on land.
+If your hands are used to years of holding down Ctrl, this would be a valid question. Here are a few use cases that may or may not apply to you:
+- W-Tapping in 1.8 PvP is made way easier since you only have to tap W to guarantee a sprint.
+- Mac or other keyboard layouts that do not have Ctrl in the corner can make it hard to hold sprint.
+- Sprint is guaranteed in speedrunning to optimize movement on land.
 
 ## Why Toggle Sneak?
-Maybe you got convinced of toggle sprint since it has no consequences, but toggle sneak can trip you up if you are used to holding it down, especially since sneaking is usually done in dangerous areas. Here are a couple more cases for toggle sneak:
-- Guaranteed safe bridging over the void, which is useful in Bedwars but is especially helpful in the End in survival as bridging can take minutes, which will tire your finger out.
-- In Manhunts or Hide-and-Seek games, if allowed, toggle sneak will allow your nametag to remain invisible without slipups.
+While toggle sprint is an easy choice with zero downsides, toggle sneak can trip you up if you are used to holding the key down, especially since sneaking is usually done in dangerous areas. Here are a couple more cases for toggle sneak:
+- Guaranteed safe bridging over the void. While this is great for Bedwars, it's especially helpful in the End during survival mode where bridging can take minutes and tire your finger out.
+- In Manhunts or Hide-and-Seek games, if allowed, toggle sneak keeps your nametag hidden without any slip-ups.
 
 ## Using Toggle Sprint/Sneak on Lunar Client
-Toggle Sprint/Sneak mod is available across all Minecraft versions and add-ons on Lunar Client. Start by launching Lunar CLient. If you do not have it installed already, you can download it [here](https://www.lunarclient.com/download). Once you've launched Lunar Client, join any Minecraft world/server and press **Right Shift** then click **Mods** and search for **Toggle Sprint**.
+The Toggle Sprint/Sneak mod is available across all Minecraft versions and add-ons on Lunar Client. Start by launching Lunar Client. If you do not have it installed already, you can download it [here](https://www.lunarclient.com/download). Once you've launched Lunar Client, join any Minecraft world/server and press **Right Shift**, then click **Mods**, and search for **Toggle Sprint**.
 <figure>
     <img src="./images/mod.png" style="border-radius: 1rem;" >
     <figcaption style="text-align: center; width: 100%; margin-top: 10px; font-style: italic; font-size: 14px;" >
@@ -25,11 +25,11 @@ Toggle Sprint/Sneak mod is available across all Minecraft versions and add-ons o
 </figure>
 
 ## Why not vanilla toggle?
-In 1.15, Minecraft introduced Toggle Sprint and Sneak options to the vanilla controls settings. This begs the question, why have a dedicated mod that exists in vanilla? Well for starters, Lunar Client supports versions before 1.15, most noteably 1.8. Besides that, our built-in mod has a lot more additional features than just a simple toggle.
+In 1.15, Minecraft introduced Toggle Sprint and Sneak options to the vanilla controls settings. This begs the question: why have a dedicated mod that exists in vanilla? Well, for starters, Lunar Client supports versions before 1.15, most notably 1.8. Besides that, our built-in mod has a lot more features than just a simple toggle.
 
 ### HUD Options
 
-The mod displays your current movement status (Sprinting, Sneaking, Riding, Flying, Descending) and you can also customize the text color, shadow, scale, removing the square brackets and even choosing to display an icon!
+The mod displays your current movement status (Sprinting, Sneaking, Riding, Flying, Descending), and you can also customize the text color, shadow, and scale, remove the square brackets, and even choose to display an icon!
 <figure>
     <img src="./images/status.png" style="border-radius: 1rem;" >
     <figcaption style="text-align: center; width: 100%; margin-top: 10px; font-style: italic; font-size: 14px;" >
@@ -37,7 +37,7 @@ The mod displays your current movement status (Sprinting, Sneaking, Riding, Flyi
     </figcaption>
 </figure>
 
-As you can see it lets you know whether the Sprint/Sneak is toggled or the key is held down so it is never ambiguous. You can even customize the text itself to your liking!
+As you can see, it lets you know whether Sprint/Sneak is toggled or the key is held down, so it is never ambiguous. You can even customize the text itself to your liking!
 
 <figure>
     <img src="./images/custom_text.png" style="border-radius: 1rem;" >
@@ -48,7 +48,7 @@ As you can see it lets you know whether the Sprint/Sneak is toggled or the key i
 
 ###  Custom Behavior
 
-The mod allows you to enable/disable sprinting for double tapping the forward key (W) which can not be disabled in the vanilla game. The mod also gives you an option to allow sneaking when inside a container GUI.
+The mod allows you to enable/disable sprinting via double-tapping the forward key (W), which cannot be disabled in the vanilla game. The mod also gives you an option to allow sneaking when inside a container GUI.
 
 <figure>
     <img src="./images/sneak.gif" style="border-radius: 1rem;" >
@@ -59,7 +59,7 @@ The mod allows you to enable/disable sprinting for double tapping the forward ke
 
 ### Fly Boost
 
-One of the best features of the mod is allowing you to boost flight speed in Creative mode.
+One of the best features of the mod is the ability to boost flight speed in Creative mode.
 
 <figure>
     <img src="./images/flight.gif" style="border-radius: 1rem;" >
@@ -70,7 +70,7 @@ One of the best features of the mod is allowing you to boost flight speed in Cre
 
 ### Custom Keybind
 
-If you want the option to hold or toggle, you can change the keybind for toggling to be a separate key, leaving LCtrl and LShift for vanilla Sprint and Sneak behavior.
+If you want the option to both hold and toggle, you can change the toggle mechanic to a separate key. This leaves LCtrl and LShift dedicated to standard vanilla behavior.
 
 ---
 
